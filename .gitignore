@@ -1,3 +1,25 @@
+node_modules/
+dist/
+build/
+.vite/
+.cache/
+/.pnp/
+/.pnp.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+.env
+.env.local
+.env.*.local
+.idea/
+.vscode/
+/.history/
+*.log
+*.tgz
+*.zip
+*.tsbuildinfo
 # Logs
 logs
 *.log
